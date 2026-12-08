@@ -1,0 +1,30 @@
+[
+ {
+  "ckpt": "dqn_0020k.pt",
+  "env_steps": 20018,
+  "goal": 0.0,
+  "collision": 1.0,
+  "timeout": 0.0
+ },
+ {
+  "ckpt": "dqn_0040k.pt",
+  "env_steps": 40055,
+  "goal": 0.0,
+  "collision": 1.0,
+  "timeout": 0.0
+ },
+ {
+  "ckpt": "dqn_0060k.pt",
+  "env_steps": 60120,
+  "goal": 0.005,
+  "collision": 0.965,
+  "timeout": 0.03
+ },
+ {
+  "ckpt": "dqn_final.pt",
+  "env_steps": 80015,
+  "goal": 0.0,
+  "collision": 0.805,
+  "timeout": 0.195
+ }
+]

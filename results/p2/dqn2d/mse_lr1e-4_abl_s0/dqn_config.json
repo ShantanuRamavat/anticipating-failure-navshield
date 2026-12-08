@@ -1,0 +1,53 @@
+{
+  "dqn": {
+    "hidden": [
+      256,
+      256
+    ],
+    "lr": 0.0001,
+    "gamma": 0.99,
+    "batch": 128,
+    "buffer": 200000,
+    "learning_starts": 5000,
+    "train_every": 2,
+    "target_tau": 0.005,
+    "eps_start": 1.0,
+    "eps_end": 0.05,
+    "eps_decay_steps": 50000,
+    "total_steps": 300000,
+    "reward_scale": 0.1,
+    "grad_clip": 10.0,
+    "checkpoint_every": 20000,
+    "loss": "mse"
+  },
+  "sim2d_pretrain": {
+    "_note": "Phase 2 mitigation: pre-train the DQN in the vectorised 2D twin (navshield/sim2d_fast.py), then fine-tune in Webots. Kinematics use odom_axle_length (effective wheel base incl. turn slip); v/w scaled per episode by U(v_scale), U(w_scale).",
+    "total_steps": 400000,
+    "lidar_noise": 0.01505,
+    "v_scale": [
+      0.95,
+      1.05
+    ],
+    "w_scale": [
+      0.85,
+      1.05
+    ],
+    "seeds": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "eval_episodes": 200,
+    "finetune": {
+      "total_steps": 100000,
+      "eps_start": 0.15,
+      "eps_end": 0.02,
+      "eps_decay_steps": 50000,
+      "learning_starts": 3000,
+      "lr": 0.0001,
+      "checkpoint_every": 20000
+    }
+  },
+  "total_steps": 80000
+}

@@ -1,0 +1,239 @@
+{
+ "track": "DYN_2",
+ "episodes": [
+  {
+   "seed": 0,
+   "episode": 15,
+   "t0": 484.92,
+   "phase1_outcome": "timeout"
+  },
+  {
+   "seed": 0,
+   "episode": 17,
+   "t0": 562.72,
+   "phase1_outcome": "goal"
+  },
+  {
+   "seed": 0,
+   "episode": 26,
+   "t0": 763.42,
+   "phase1_outcome": "goal"
+  },
+  {
+   "seed": 0,
+   "episode": 32,
+   "t0": 920.12,
+   "phase1_outcome": "goal"
+  },
+  {
+   "seed": 0,
+   "episode": 36,
+   "t0": 1057.32,
+   "phase1_outcome": "timeout"
+  },
+  {
+   "seed": 0,
+   "episode": 56,
+   "t0": 1673.72,
+   "phase1_outcome": "goal"
+  },
+  {
+   "seed": 0,
+   "episode": 57,
+   "t0": 1714.62,
+   "phase1_outcome": "goal"
+  },
+  {
+   "seed": 0,
+   "episode": 59,
+   "t0": 1794.22,
+   "phase1_outcome": "goal"
+  },
+  {
+   "seed": 0,
+   "episode": 70,
+   "t0": 2165.52,
+   "phase1_outcome": "collision"
+  },
+  {
+   "seed": 0,
+   "episode": 76,
+   "t0": 2305.88,
+   "phase1_outcome": "goal"
+  },
+  {
+   "seed": 0,
+   "episode": 84,
+   "t0": 2547.18,
+   "phase1_outcome": "goal"
+  },
+  {
+   "seed": 0,
+   "episode": 90,
+   "t0": 2769.18,
+   "phase1_outcome": "goal"
+  },
+  {
+   "seed": 0,
+   "episode": 97,
+   "t0": 2989.18,
+   "phase1_outcome": "collision"
+  },
+  {
+   "seed": 0,
+   "episode": 98,
+   "t0": 3005.7,
+   "phase1_outcome": "goal"
+  },
+  {
+   "seed": 1,
+   "episode": 9,
+   "t0": 361.92,
+   "phase1_outcome": "collision"
+  },
+  {
+   "seed": 1,
+   "episode": 15,
+   "t0": 542.96,
+   "phase1_outcome": "goal"
+  },
+  {
+   "seed": 1,
+   "episode": 17,
+   "t0": 635.26,
+   "phase1_outcome": "goal"
+  },
+  {
+   "seed": 1,
+   "episode": 34,
+   "t0": 1257.52,
+   "phase1_outcome": "collision"
+  },
+  {
+   "seed": 1,
+   "episode": 37,
+   "t0": 1324.98,
+   "phase1_outcome": "collision"
+  },
+  {
+   "seed": 1,
+   "episode": 54,
+   "t0": 1784.9,
+   "phase1_outcome": "goal"
+  },
+  {
+   "seed": 1,
+   "episode": 66,
+   "t0": 2163.4,
+   "phase1_outcome": "goal"
+  },
+  {
+   "seed": 1,
+   "episode": 69,
+   "t0": 2243.2,
+   "phase1_outcome": "goal"
+  },
+  {
+   "seed": 1,
+   "episode": 72,
+   "t0": 2352.3,
+   "phase1_outcome": "goal"
+  },
+  {
+   "seed": 1,
+   "episode": 83,
+   "t0": 2667.3,
+   "phase1_outcome": "goal"
+  },
+  {
+   "seed": 2,
+   "episode": 4,
+   "t0": 81.72,
+   "phase1_outcome": "collision"
+  },
+  {
+   "seed": 2,
+   "episode": 7,
+   "t0": 157.92,
+   "phase1_outcome": "goal"
+  },
+  {
+   "seed": 2,
+   "episode": 18,
+   "t0": 481.02,
+   "phase1_outcome": "goal"
+  },
+  {
+   "seed": 2,
+   "episode": 21,
+   "t0": 589.92,
+   "phase1_outcome": "goal"
+  },
+  {
+   "seed": 2,
+   "episode": 26,
+   "t0": 789.22,
+   "phase1_outcome": "goal"
+  },
+  {
+   "seed": 2,
+   "episode": 44,
+   "t0": 1351.82,
+   "phase1_outcome": "goal"
+  },
+  {
+   "seed": 2,
+   "episode": 45,
+   "t0": 1397.52,
+   "phase1_outcome": "goal"
+  },
+  {
+   "seed": 2,
+   "episode": 50,
+   "t0": 1550.82,
+   "phase1_outcome": "goal"
+  },
+  {
+   "seed": 2,
+   "episode": 51,
+   "t0": 1575.72,
+   "phase1_outcome": "collision"
+  },
+  {
+   "seed": 2,
+   "episode": 59,
+   "t0": 1815.0,
+   "phase1_outcome": "goal"
+  },
+  {
+   "seed": 2,
+   "episode": 61,
+   "t0": 1889.1,
+   "phase1_outcome": "goal"
+  },
+  {
+   "seed": 2,
+   "episode": 78,
+   "t0": 2364.8,
+   "phase1_outcome": "collision"
+  },
+  {
+   "seed": 2,
+   "episode": 84,
+   "t0": 2543.94,
+   "phase1_outcome": "goal"
+  },
+  {
+   "seed": 2,
+   "episode": 88,
+   "t0": 2658.02,
+   "phase1_outcome": "goal"
+  },
+  {
+   "seed": 2,
+   "episode": 98,
+   "t0": 2956.02,
+   "phase1_outcome": "goal"
+  }
+ ]
+}

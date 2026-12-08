@@ -1,0 +1,199 @@
+{
+  "policies": {
+    "random": {
+      "episodes": 300,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "control_steps": 44099,
+      "sim_hours": 1.22,
+      "goal_rate": 0.0033333333333333335,
+      "collision_rate": 0.99,
+      "timeout_rate": 0.00666666666666671,
+      "goals_to_collisions": 0.003367003367003367,
+      "mean_steps": 146.99666666666667,
+      "mean_time_to_goal_s": 11.8,
+      "path_efficiency_on_success": 1.0702299564947173,
+      "mean_return": -101.65302333333334,
+      "odom_drift_median_m": 0.0035,
+      "odom_drift_p95_m": 0.012510000000000004,
+      "per_seed_goal_rate": {
+        "0": 0.01,
+        "1": 0.0,
+        "2": 0.0
+      },
+      "per_seed_collision_rate": {
+        "0": 0.99,
+        "1": 0.98,
+        "2": 1.0
+      },
+      "log_rows_all_finite": true,
+      "sim_errors": 0,
+      "done_flags_match_episodes": true
+    },
+    "reactive": {
+      "episodes": 300,
+      "seeds": [
+        0,
+        1,
+        2
+      ],
+      "control_steps": 93151,
+      "sim_hours": 2.59,
+      "goal_rate": 0.9366666666666666,
+      "collision_rate": 0.03333333333333333,
+      "timeout_rate": 0.030000000000000027,
+      "goals_to_collisions": 28.1,
+      "mean_steps": 310.50333333333333,
+      "mean_time_to_goal_s": 30.448398576512457,
+      "path_efficiency_on_success": 0.8729065452630886,
+      "mean_return": 95.46107333333333,
+      "odom_drift_median_m": 0.0134,
+      "odom_drift_p95_m": 0.027720000000000005,
+      "per_seed_goal_rate": {
+        "0": 0.94,
+        "1": 0.94,
+        "2": 0.93
+      },
+      "per_seed_collision_rate": {
+        "0": 0.02,
+        "1": 0.04,
+        "2": 0.04
+      },
+      "log_rows_all_finite": true,
+      "sim_errors": 0,
+      "done_flags_match_episodes": true
+    }
+  },
+  "sensor_check": {
+    "lidar": [
+      {
+        "pose": [
+          -1.5,
+          0.5,
+          0.0
+        ],
+        "n_valid": 269,
+        "mae_m": 0.01631228406292917,
+        "median_abs_err_m": 0.007741106267231457,
+        "p95_abs_err_m": 0.035597260503421234,
+        "frac_within_5cm": 0.9776951672862454,
+        "mae_if_order_reversed_m": 1.0671525955346648,
+        "front_measured_m": 1.4572895765304565,
+        "front_expected_m": 1.4349251431565517
+      },
+      {
+        "pose": [
+          0.0,
+          -1.0,
+          1.571
+        ],
+        "n_valid": 251,
+        "mae_m": 0.01779449705150124,
+        "median_abs_err_m": 0.009056158201372178,
+        "p95_abs_err_m": 0.02959699845783048,
+        "frac_within_5cm": 0.9800796812749004,
+        "mae_if_order_reversed_m": 1.1369773939292007,
+        "front_measured_m": 1.370758295059204,
+        "front_expected_m": 1.391029631906354
+      },
+      {
+        "pose": [
+          2.5,
+          -2.0,
+          -3.142
+        ],
+        "n_valid": 305,
+        "mae_m": 0.013173206864858797,
+        "median_abs_err_m": 0.006386086997651308,
+        "p95_abs_err_m": 0.04837445899779874,
+        "frac_within_5cm": 0.9508196721311475,
+        "mae_if_order_reversed_m": 1.100927931230082,
+        "front_measured_m": 0.9842315316200256,
+        "front_expected_m": 0.9800000038600621
+      },
+      {
+        "pose": [
+          -2.5,
+          2.5,
+          -0.785
+        ],
+        "n_valid": 327,
+        "mae_m": 0.022035025567789496,
+        "median_abs_err_m": 0.00916946242699701,
+        "p95_abs_err_m": 0.046576994511295745,
+        "frac_within_5cm": 0.9510703363914373,
+        "mae_if_order_reversed_m": 0.4861544739846617,
+        "front_measured_m": 1.3462817668914795,
+        "front_expected_m": 1.3735029540444903
+      },
+      {
+        "pose": [
+          0.6,
+          1.8,
+          2.3
+        ],
+        "n_valid": 225,
+        "mae_m": 0.047956090815686955,
+        "median_abs_err_m": 0.012556311053758984,
+        "p95_abs_err_m": 0.13426747891415122,
+        "frac_within_5cm": 0.8977777777777778,
+        "mae_if_order_reversed_m": 1.147195262022117,
+        "front_measured_m": 1.3997122049331665,
+        "front_expected_m": 1.415869460809294
+      },
+      {
+        "pose": [
+          -0.2,
+          -3.0,
+          0.4
+        ],
+        "n_valid": 290,
+        "mae_m": 0.0214560235435544,
+        "median_abs_err_m": 0.011422828034281296,
+        "p95_abs_err_m": 0.06807631837715913,
+        "frac_within_5cm": 0.9137931034482759,
+        "mae_if_order_reversed_m": 0.9075792806278233,
+        "front_measured_m": 3.5,
+        "front_expected_m": 3.5
+      }
+    ],
+    "devices": {
+      "lidar_name": "LDS-01",
+      "horizontal_resolution": 360,
+      "fov_rad": 6.28318,
+      "min_range": 0.12,
+      "max_range": 3.5,
+      "basic_time_step_ms": 20,
+      "control_period_ms": 100
+    },
+    "odometry": {
+      "duration_s": 11.0,
+      "path_length_m": 1.4108916608955895,
+      "final_pos_err_m": 0.0021320764005995727,
+      "max_pos_err_m": 0.002177602645301647,
+      "final_heading_err_rad": 0.00011155846363841704
+    }
+  },
+  "environment": {
+    "python": "3.11.1",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "numpy": "1.26.4",
+    "scipy": "1.17.1",
+    "sklearn": "1.3.1",
+    "pandas": "2.2.2",
+    "torch": "2.8.0+cu126",
+    "matplotlib": "3.8.0",
+    "tensorboard": "2.14.1",
+    "gymnasium": "1.4.0",
+    "stable_baselines3": "2.9.2",
+    "cv2": "4.8.0",
+    "webots_exe": "D:\\DevTools\\Webots\\msys64\\mingw64\\bin\\webots.exe",
+    "webots_version": "R2025a",
+    "torch_forward_ok": true,
+    "cuda_available": true,
+    "cuda_device": "NVIDIA GeForce GTX 1650 Ti"
+  }
+}

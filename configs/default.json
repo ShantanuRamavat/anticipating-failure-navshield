@@ -1,0 +1,99 @@
+{
+  "_comment": "Shared experiment config. Values marked (proposal) come straight from the project proposal.",
+
+  "control_hz": 10,
+  "basic_time_step_ms": 20,
+  "max_steps": 600,
+
+  "lidar_max_range": 3.5,
+  "n_lidar_sectors": 16,
+
+  "linear_speed": 0.15,
+  "angular_speeds": [-1.5, -0.75, 0.0, 0.75, 1.5],
+
+  "wheel_radius": 0.033,
+  "axle_length": 0.160,
+  "odom_heading": "gyro",
+  "odom_axle_length": 0.1776,
+  "_odom_note": "odometry = encoder distance + gyro-integrated heading. odom_axle_length is only the encoder-only fallback (effective wheel base fitted in the Phase 1 sensor check; Webots turns slip 10-11%)",
+  "max_wheel_speed": 6.67,
+
+  "robot_radius": 0.105,
+  "body_offset_x": -0.032,
+  "lidar_offset_x": -0.030,
+  "collision_clearance": 0.01,
+  "goal_tolerance": 0.20,
+  "min_start_goal_dist": 1.5,
+  "spawn_clearance": 0.35,
+
+  "reward": {
+    "progress_gain": 2.5,
+    "step_penalty": 0.01,
+    "proximity_gain": 0.5,
+    "proximity_dist": 0.25,
+    "goal_bonus": 100.0,
+    "collision_penalty": -100.0
+  },
+
+  "reactive": {
+    "front_stop_dist": 0.45,
+    "side_avoid_dist": 0.35,
+    "heading_gain": 1.2
+  },
+
+  "goal_from": "odom",
+  "window_T": 10,
+  "horizons_k": [2, 5, 10, 20],
+  "_phase2": "Phase 2 settings below. Maps are split by id so no arrangement is shared between train and test (TA feedback 1).",
+  "p2_fast_step": true,
+  "_p2_fast_step": "Phase 2 controller advances Webots 100 ms per call (physics still 20 ms); 1.8x faster in parallel runs, same trajectories within a few steps",
+  "maps": {"min_gap": 0.45, "train": [1, 40], "val": [41, 50], "test": [51, 70]},
+
+  "dqn": {
+    "hidden": [256, 256], "lr": 0.0003, "gamma": 0.99, "batch": 128, "buffer": 200000,
+    "learning_starts": 5000, "train_every": 2, "target_tau": 0.005,
+    "eps_start": 1.0, "eps_end": 0.05, "eps_decay_steps": 100000,
+    "total_steps": 300000, "reward_scale": 0.1, "grad_clip": 10.0, "checkpoint_every": 25000
+  },
+
+  "sim2d_pretrain": {
+    "_note": "Phase 2 mitigation: pre-train the DQN in the vectorised 2D twin (navshield/sim2d_fast.py), then fine-tune in Webots. Kinematics use odom_axle_length (effective wheel base incl. turn slip); v/w scaled per episode by U(v_scale), U(w_scale).",
+    "total_steps": 400000, "lidar_noise": 0.01505, "v_scale": [0.95, 1.05], "w_scale": [0.85, 1.05],
+    "seeds": [0, 1, 2, 3], "eval_episodes": 200,
+    "finetune": {"total_steps": 100000, "eps_start": 0.15, "eps_end": 0.02, "eps_decay_steps": 50000,
+                 "learning_starts": 3000, "lr": 0.0001, "checkpoint_every": 20000}
+  },
+
+  "data": {
+    "_note": "Stage-1 rollouts for the predictor. Each episode draws eps from eps_levels; recovery manoeuvres are injected so the predictor sees v = 0 rotations the shield will execute.",
+    "eps_levels": [0.0, 0.1, 0.2, 0.3],
+    "recovery_inject_prob": 0.02,
+    "recovery_inject_steps": [3, 15]
+  },
+
+  "predictor": {
+    "epochs": 12, "batch": 512, "lr": 0.001, "weight_decay": 0.0001, "dropout": 0.1, "augment_mirror": true,
+    "cnn_channels": 64, "lstm_hidden": 64, "seeds": [0, 1, 2]
+  },
+
+  "shield": {
+    "recovery_w": 1.5,
+    "min_hold_steps": 3,
+    "clear_steps": 2,
+    "max_hold_steps": 20,
+    "_release": "identical for both shields: release once held >= min_hold_steps AND the trigger has been false for clear_steps consecutive steps, or after max_hold_steps",
+    "taus": [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],
+    "distance_d": [0.20, 0.25, 0.30, 0.35, 0.40, 0.50, 0.60],
+    "front_sectors": [14, 15, 0, 1, 2],
+    "fp_oracle_steps": 10
+  },
+
+  "corridor_case": {
+    "_note": "TA comment 2 (Phase 2): case study of the Phase 1 reactive collisions with the cylinder crossing the north corridor (map 0, which is in no Phase 2 split). A crossing = a visit of the robot body to the strip of half-width r_cyl + robot_radius around that cylinder's track (visits < merge_gap_s apart are merged); a shield 'intervenes' on a crossing if it alarms between approach_s before the robot enters the strip and the moment it leaves it.",
+    "phase1_runs": ["results/webots/reactive_s0", "results/webots/reactive_s1", "results/webots/reactive_s2"],
+    "approach_s": 2.0,
+    "merge_gap_s": 1.0,
+    "far_budget": 0.05,
+    "replay_faststep": false
+  }
+}

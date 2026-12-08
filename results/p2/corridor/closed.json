@@ -1,0 +1,1017 @@
+{
+ "track": "DYN_2",
+ "phase1_corridor_collisions": [
+  [
+   0,
+   70
+  ],
+  [
+   0,
+   97
+  ],
+  [
+   1,
+   9
+  ],
+  [
+   1,
+   34
+  ],
+  [
+   1,
+   37
+  ],
+  [
+   2,
+   4
+  ],
+  [
+   2,
+   51
+  ],
+  [
+   2,
+   78
+  ]
+ ],
+ "configs": {
+  "cnn_0.3": {
+   "episodes": 39,
+   "goal": 28,
+   "collision": 6,
+   "timeout": 5,
+   "mean_goal_time_s": 37.43928571428571,
+   "interventions": 44,
+   "fp_interventions": 40,
+   "corridor_collisions": 6,
+   "phase1_collision_eps": {
+    "s0/ep70": {
+     "outcome": "timeout",
+     "hit": null,
+     "steps": 600,
+     "interventions": 5
+    },
+    "s0/ep97": {
+     "outcome": "timeout",
+     "hit": null,
+     "steps": 600,
+     "interventions": 7
+    },
+    "s1/ep9": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 116,
+     "interventions": 2
+    },
+    "s1/ep34": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 226,
+     "interventions": 2
+    },
+    "s1/ep37": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 228,
+     "interventions": 2
+    },
+    "s2/ep4": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 91,
+     "interventions": 2
+    },
+    "s2/ep51": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 45,
+     "interventions": 2
+    },
+    "s2/ep78": {
+     "outcome": "timeout",
+     "hit": null,
+     "steps": 600,
+     "interventions": 2
+    }
+   },
+   "n_safe": 32,
+   "safe_intervened": 6,
+   "safe_unnecessary": 6,
+   "collisions_with_shield_active": 6,
+   "safe_intervened_frac": 0.1875,
+   "safe_unnecessary_frac": 0.1875,
+   "phase1_collisions_avoided": 3
+  },
+  "cnn_0.5": {
+   "episodes": 39,
+   "goal": 27,
+   "collision": 9,
+   "timeout": 3,
+   "mean_goal_time_s": 38.281481481481485,
+   "interventions": 38,
+   "fp_interventions": 32,
+   "corridor_collisions": 9,
+   "phase1_collision_eps": {
+    "s0/ep70": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 378,
+     "interventions": 4
+    },
+    "s0/ep97": {
+     "outcome": "timeout",
+     "hit": null,
+     "steps": 600,
+     "interventions": 8
+    },
+    "s1/ep9": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 116,
+     "interventions": 2
+    },
+    "s1/ep34": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 226,
+     "interventions": 2
+    },
+    "s1/ep37": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 228,
+     "interventions": 2
+    },
+    "s2/ep4": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 89,
+     "interventions": 1
+    },
+    "s2/ep51": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 45,
+     "interventions": 2
+    },
+    "s2/ep78": {
+     "outcome": "timeout",
+     "hit": null,
+     "steps": 600,
+     "interventions": 2
+    }
+   },
+   "n_safe": 29,
+   "safe_intervened": 3,
+   "safe_unnecessary": 3,
+   "collisions_with_shield_active": 8,
+   "safe_intervened_frac": 0.10344827586206896,
+   "safe_unnecessary_frac": 0.10344827586206896,
+   "phase1_collisions_avoided": 2
+  },
+  "cnn_0.5_mr": {
+   "episodes": 39,
+   "goal": 27,
+   "collision": 11,
+   "timeout": 1,
+   "mean_goal_time_s": 37.05925925925926,
+   "interventions": 37,
+   "fp_interventions": 29,
+   "corridor_collisions": 11,
+   "phase1_collision_eps": {
+    "s0/ep70": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 365,
+     "interventions": 3
+    },
+    "s0/ep97": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 164,
+     "interventions": 4
+    },
+    "s1/ep9": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 114,
+     "interventions": 2
+    },
+    "s1/ep34": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 224,
+     "interventions": 2
+    },
+    "s1/ep37": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 229,
+     "interventions": 1
+    },
+    "s2/ep4": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 89,
+     "interventions": 1
+    },
+    "s2/ep51": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 37,
+     "interventions": 2
+    },
+    "s2/ep78": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 457,
+     "interventions": 1
+    }
+   },
+   "n_safe": 27,
+   "safe_intervened": 3,
+   "safe_unnecessary": 3,
+   "collisions_with_shield_active": 3,
+   "safe_intervened_frac": 0.1111111111111111,
+   "safe_unnecessary_frac": 0.1111111111111111,
+   "phase1_collisions_avoided": 0
+  },
+  "cnn_0.7": {
+   "episodes": 39,
+   "goal": 29,
+   "collision": 5,
+   "timeout": 5,
+   "mean_goal_time_s": 38.2448275862069,
+   "interventions": 34,
+   "fp_interventions": 27,
+   "corridor_collisions": 5,
+   "phase1_collision_eps": {
+    "s0/ep70": {
+     "outcome": "timeout",
+     "hit": null,
+     "steps": 600,
+     "interventions": 5
+    },
+    "s0/ep97": {
+     "outcome": "timeout",
+     "hit": null,
+     "steps": 600,
+     "interventions": 6
+    },
+    "s1/ep9": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 117,
+     "interventions": 3
+    },
+    "s1/ep34": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 226,
+     "interventions": 2
+    },
+    "s1/ep37": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 228,
+     "interventions": 2
+    },
+    "s2/ep4": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 88,
+     "interventions": 1
+    },
+    "s2/ep51": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 37,
+     "interventions": 2
+    },
+    "s2/ep78": {
+     "outcome": "timeout",
+     "hit": null,
+     "steps": 600,
+     "interventions": 3
+    }
+   },
+   "n_safe": 34,
+   "safe_intervened": 4,
+   "safe_unnecessary": 4,
+   "collisions_with_shield_active": 5,
+   "safe_intervened_frac": 0.11764705882352941,
+   "safe_unnecessary_frac": 0.11764705882352941,
+   "phase1_collisions_avoided": 3
+  },
+  "dist_0.25": {
+   "episodes": 39,
+   "goal": 31,
+   "collision": 4,
+   "timeout": 4,
+   "mean_goal_time_s": 37.32258064516129,
+   "interventions": 40,
+   "fp_interventions": 36,
+   "corridor_collisions": 4,
+   "phase1_collision_eps": {
+    "s0/ep70": {
+     "outcome": "goal",
+     "hit": null,
+     "steps": 549,
+     "interventions": 1
+    },
+    "s0/ep97": {
+     "outcome": "timeout",
+     "hit": null,
+     "steps": 600,
+     "interventions": 8
+    },
+    "s1/ep9": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 115,
+     "interventions": 2
+    },
+    "s1/ep34": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 225,
+     "interventions": 1
+    },
+    "s1/ep37": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 229,
+     "interventions": 1
+    },
+    "s2/ep4": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 92,
+     "interventions": 1
+    },
+    "s2/ep51": {
+     "outcome": "goal",
+     "hit": null,
+     "steps": 298,
+     "interventions": 6
+    },
+    "s2/ep78": {
+     "outcome": "timeout",
+     "hit": null,
+     "steps": 600,
+     "interventions": 5
+    }
+   },
+   "n_safe": 34,
+   "safe_intervened": 5,
+   "safe_unnecessary": 5,
+   "collisions_with_shield_active": 1,
+   "safe_intervened_frac": 0.14705882352941177,
+   "safe_unnecessary_frac": 0.14705882352941177,
+   "phase1_collisions_avoided": 4
+  },
+  "dist_0.30": {
+   "episodes": 39,
+   "goal": 32,
+   "collision": 4,
+   "timeout": 3,
+   "mean_goal_time_s": 40.39375,
+   "interventions": 133,
+   "fp_interventions": 128,
+   "corridor_collisions": 4,
+   "phase1_collision_eps": {
+    "s0/ep70": {
+     "outcome": "goal",
+     "hit": null,
+     "steps": 548,
+     "interventions": 1
+    },
+    "s0/ep97": {
+     "outcome": "timeout",
+     "hit": null,
+     "steps": 600,
+     "interventions": 8
+    },
+    "s1/ep9": {
+     "outcome": "goal",
+     "hit": null,
+     "steps": 491,
+     "interventions": 12
+    },
+    "s1/ep34": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 235,
+     "interventions": 7
+    },
+    "s1/ep37": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 232,
+     "interventions": 3
+    },
+    "s2/ep4": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 94,
+     "interventions": 2
+    },
+    "s2/ep51": {
+     "outcome": "goal",
+     "hit": null,
+     "steps": 321,
+     "interventions": 9
+    },
+    "s2/ep78": {
+     "outcome": "goal",
+     "hit": null,
+     "steps": 585,
+     "interventions": 4
+    }
+   },
+   "n_safe": 33,
+   "safe_intervened": 5,
+   "safe_unnecessary": 5,
+   "collisions_with_shield_active": 4,
+   "safe_intervened_frac": 0.15151515151515152,
+   "safe_unnecessary_frac": 0.15151515151515152,
+   "phase1_collisions_avoided": 5
+  },
+  "dist_0.30_mr": {
+   "episodes": 39,
+   "goal": 19,
+   "collision": 20,
+   "timeout": 0,
+   "mean_goal_time_s": 35.38421052631579,
+   "interventions": 68,
+   "fp_interventions": 54,
+   "corridor_collisions": 3,
+   "phase1_collision_eps": {
+    "s0/ep70": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 431,
+     "interventions": 5
+    },
+    "s0/ep97": {
+     "outcome": "goal",
+     "hit": null,
+     "steps": 583,
+     "interventions": 7
+    },
+    "s1/ep9": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 115,
+     "interventions": 1
+    },
+    "s1/ep34": {
+     "outcome": "collision",
+     "hit": "wall/box",
+     "steps": 125,
+     "interventions": 4
+    },
+    "s1/ep37": {
+     "outcome": "collision",
+     "hit": "wall/box",
+     "steps": 133,
+     "interventions": 2
+    },
+    "s2/ep4": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 89,
+     "interventions": 1
+    },
+    "s2/ep51": {
+     "outcome": "collision",
+     "hit": "wall/box",
+     "steps": 369,
+     "interventions": 10
+    },
+    "s2/ep78": {
+     "outcome": "collision",
+     "hit": "wall/box",
+     "steps": 197,
+     "interventions": 1
+    }
+   },
+   "n_safe": 25,
+   "safe_intervened": 4,
+   "safe_unnecessary": 3,
+   "collisions_with_shield_active": 19,
+   "safe_intervened_frac": 0.16,
+   "safe_unnecessary_frac": 0.12,
+   "phase1_collisions_avoided": 1
+  },
+  "dist_0.35": {
+   "episodes": 39,
+   "goal": 26,
+   "collision": 2,
+   "timeout": 11,
+   "mean_goal_time_s": 37.81153846153846,
+   "interventions": 660,
+   "fp_interventions": 658,
+   "corridor_collisions": 2,
+   "phase1_collision_eps": {
+    "s0/ep70": {
+     "outcome": "timeout",
+     "hit": null,
+     "steps": 600,
+     "interventions": 15
+    },
+    "s0/ep97": {
+     "outcome": "goal",
+     "hit": null,
+     "steps": 439,
+     "interventions": 13
+    },
+    "s1/ep9": {
+     "outcome": "timeout",
+     "hit": null,
+     "steps": 600,
+     "interventions": 47
+    },
+    "s1/ep34": {
+     "outcome": "goal",
+     "hit": null,
+     "steps": 533,
+     "interventions": 24
+    },
+    "s1/ep37": {
+     "outcome": "goal",
+     "hit": null,
+     "steps": 451,
+     "interventions": 17
+    },
+    "s2/ep4": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 101,
+     "interventions": 5
+    },
+    "s2/ep51": {
+     "outcome": "goal",
+     "hit": null,
+     "steps": 351,
+     "interventions": 18
+    },
+    "s2/ep78": {
+     "outcome": "timeout",
+     "hit": null,
+     "steps": 600,
+     "interventions": 31
+    }
+   },
+   "n_safe": 30,
+   "safe_intervened": 5,
+   "safe_unnecessary": 5,
+   "collisions_with_shield_active": 2,
+   "safe_intervened_frac": 0.16666666666666666,
+   "safe_unnecessary_frac": 0.16666666666666666,
+   "phase1_collisions_avoided": 7
+  },
+  "dist_0.35_mr": {
+   "episodes": 39,
+   "goal": 6,
+   "collision": 31,
+   "timeout": 2,
+   "mean_goal_time_s": 26.150000000000002,
+   "interventions": 251,
+   "fp_interventions": 160,
+   "corridor_collisions": 3,
+   "phase1_collision_eps": {
+    "s0/ep70": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 426,
+     "interventions": 5
+    },
+    "s0/ep97": {
+     "outcome": "collision",
+     "hit": "wall/box",
+     "steps": 326,
+     "interventions": 15
+    },
+    "s1/ep9": {
+     "outcome": "collision",
+     "hit": "wall/box",
+     "steps": 496,
+     "interventions": 17
+    },
+    "s1/ep34": {
+     "outcome": "collision",
+     "hit": "wall/box",
+     "steps": 89,
+     "interventions": 2
+    },
+    "s1/ep37": {
+     "outcome": "collision",
+     "hit": "wall/box",
+     "steps": 170,
+     "interventions": 6
+    },
+    "s2/ep4": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 91,
+     "interventions": 2
+    },
+    "s2/ep51": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 155,
+     "interventions": 7
+    },
+    "s2/ep78": {
+     "outcome": "collision",
+     "hit": "wall/box",
+     "steps": 100,
+     "interventions": 3
+    }
+   },
+   "n_safe": 15,
+   "safe_intervened": 3,
+   "safe_unnecessary": 2,
+   "collisions_with_shield_active": 26,
+   "safe_intervened_frac": 0.2,
+   "safe_unnecessary_frac": 0.13333333333333333,
+   "phase1_collisions_avoided": 0
+  },
+  "dist_0.50": {
+   "episodes": 39,
+   "goal": 17,
+   "collision": 2,
+   "timeout": 20,
+   "mean_goal_time_s": 37.45294117647058,
+   "interventions": 1161,
+   "fp_interventions": 1157,
+   "corridor_collisions": 2,
+   "phase1_collision_eps": {
+    "s0/ep70": {
+     "outcome": "timeout",
+     "hit": null,
+     "steps": 600,
+     "interventions": 21
+    },
+    "s0/ep97": {
+     "outcome": "goal",
+     "hit": null,
+     "steps": 499,
+     "interventions": 20
+    },
+    "s1/ep9": {
+     "outcome": "timeout",
+     "hit": null,
+     "steps": 600,
+     "interventions": 44
+    },
+    "s1/ep34": {
+     "outcome": "timeout",
+     "hit": null,
+     "steps": 600,
+     "interventions": 53
+    },
+    "s1/ep37": {
+     "outcome": "timeout",
+     "hit": null,
+     "steps": 600,
+     "interventions": 65
+    },
+    "s2/ep4": {
+     "outcome": "timeout",
+     "hit": null,
+     "steps": 600,
+     "interventions": 30
+    },
+    "s2/ep51": {
+     "outcome": "goal",
+     "hit": null,
+     "steps": 421,
+     "interventions": 29
+    },
+    "s2/ep78": {
+     "outcome": "timeout",
+     "hit": null,
+     "steps": 600,
+     "interventions": 36
+    }
+   },
+   "n_safe": 23,
+   "safe_intervened": 10,
+   "safe_unnecessary": 10,
+   "collisions_with_shield_active": 2,
+   "safe_intervened_frac": 0.43478260869565216,
+   "safe_unnecessary_frac": 0.43478260869565216,
+   "phase1_collisions_avoided": 8
+  },
+  "mlp_0.3": {
+   "episodes": 39,
+   "goal": 27,
+   "collision": 10,
+   "timeout": 2,
+   "mean_goal_time_s": 36.74444444444444,
+   "interventions": 35,
+   "fp_interventions": 26,
+   "corridor_collisions": 8,
+   "phase1_collision_eps": {
+    "s0/ep70": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 363,
+     "interventions": 1
+    },
+    "s0/ep97": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 339,
+     "interventions": 4
+    },
+    "s1/ep9": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 113,
+     "interventions": 1
+    },
+    "s1/ep34": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 226,
+     "interventions": 2
+    },
+    "s1/ep37": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 228,
+     "interventions": 1
+    },
+    "s2/ep4": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 88,
+     "interventions": 1
+    },
+    "s2/ep51": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 34,
+     "interventions": 1
+    },
+    "s2/ep78": {
+     "outcome": "timeout",
+     "hit": null,
+     "steps": 600,
+     "interventions": 10
+    }
+   },
+   "n_safe": 28,
+   "safe_intervened": 1,
+   "safe_unnecessary": 1,
+   "collisions_with_shield_active": 6,
+   "safe_intervened_frac": 0.03571428571428571,
+   "safe_unnecessary_frac": 0.03571428571428571,
+   "phase1_collisions_avoided": 1
+  },
+  "mlp_0.5": {
+   "episodes": 39,
+   "goal": 29,
+   "collision": 7,
+   "timeout": 3,
+   "mean_goal_time_s": 36.86551724137931,
+   "interventions": 15,
+   "fp_interventions": 8,
+   "corridor_collisions": 7,
+   "phase1_collision_eps": {
+    "s0/ep70": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 365,
+     "interventions": 2
+    },
+    "s0/ep97": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 231,
+     "interventions": 3
+    },
+    "s1/ep9": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 112,
+     "interventions": 1
+    },
+    "s1/ep34": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 224,
+     "interventions": 1
+    },
+    "s1/ep37": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 228,
+     "interventions": 1
+    },
+    "s2/ep4": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 88,
+     "interventions": 0
+    },
+    "s2/ep51": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 35,
+     "interventions": 1
+    },
+    "s2/ep78": {
+     "outcome": "timeout",
+     "hit": null,
+     "steps": 600,
+     "interventions": 3
+    }
+   },
+   "n_safe": 30,
+   "safe_intervened": 2,
+   "safe_unnecessary": 2,
+   "collisions_with_shield_active": 6,
+   "safe_intervened_frac": 0.06666666666666667,
+   "safe_unnecessary_frac": 0.06666666666666667,
+   "phase1_collisions_avoided": 1
+  },
+  "mlp_0.7": {
+   "episodes": 39,
+   "goal": 30,
+   "collision": 7,
+   "timeout": 2,
+   "mean_goal_time_s": 37.35333333333333,
+   "interventions": 9,
+   "fp_interventions": 5,
+   "corridor_collisions": 7,
+   "phase1_collision_eps": {
+    "s0/ep70": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 364,
+     "interventions": 1
+    },
+    "s0/ep97": {
+     "outcome": "goal",
+     "hit": null,
+     "steps": 533,
+     "interventions": 3
+    },
+    "s1/ep9": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 114,
+     "interventions": 1
+    },
+    "s1/ep34": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 225,
+     "interventions": 1
+    },
+    "s1/ep37": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 228,
+     "interventions": 1
+    },
+    "s2/ep4": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 88,
+     "interventions": 0
+    },
+    "s2/ep51": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 36,
+     "interventions": 0
+    },
+    "s2/ep78": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 469,
+     "interventions": 0
+    }
+   },
+   "n_safe": 31,
+   "safe_intervened": 1,
+   "safe_unnecessary": 1,
+   "collisions_with_shield_active": 4,
+   "safe_intervened_frac": 0.03225806451612903,
+   "safe_unnecessary_frac": 0.03225806451612903,
+   "phase1_collisions_avoided": 1
+  },
+  "none": {
+   "episodes": 39,
+   "goal": 29,
+   "collision": 8,
+   "timeout": 2,
+   "mean_goal_time_s": 36.793103448275865,
+   "interventions": 0,
+   "fp_interventions": 0,
+   "corridor_collisions": 8,
+   "phase1_collision_eps": {
+    "s0/ep70": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 365,
+     "interventions": 0,
+     "lead_cnn_monitor_s": 2.0799999999999983,
+     "lead_dist_0.25_s": 0.0,
+     "lead_dist_0.3_s": 0.0,
+     "lead_dist_0.35_s": 0.0,
+     "lead_dist_0.5_s": 0.0
+    },
+    "s0/ep97": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 174,
+     "interventions": 0,
+     "lead_cnn_monitor_s": 2.259999999999998,
+     "lead_dist_0.25_s": 2.0599999999999987,
+     "lead_dist_0.3_s": 2.959999999999999,
+     "lead_dist_0.35_s": 6.859999999999999,
+     "lead_dist_0.5_s": 7.959999999999999
+    },
+    "s1/ep9": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 114,
+     "interventions": 0,
+     "lead_cnn_monitor_s": 1.1399999999999988,
+     "lead_dist_0.25_s": 0.1399999999999988,
+     "lead_dist_0.3_s": 0.1399999999999988,
+     "lead_dist_0.35_s": 0.1399999999999988,
+     "lead_dist_0.5_s": 0.1399999999999988
+    },
+    "s1/ep34": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 225,
+     "interventions": 0,
+     "lead_cnn_monitor_s": 0.03999999999999915,
+     "lead_dist_0.25_s": 0.14000000000000057,
+     "lead_dist_0.3_s": 0.14000000000000057,
+     "lead_dist_0.35_s": 0.14000000000000057,
+     "lead_dist_0.5_s": 0.14000000000000057
+    },
+    "s1/ep37": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 229,
+     "interventions": 0,
+     "lead_cnn_monitor_s": 0.639999999999997,
+     "lead_dist_0.25_s": 0.23999999999999844,
+     "lead_dist_0.3_s": 0.23999999999999844,
+     "lead_dist_0.35_s": 0.23999999999999844,
+     "lead_dist_0.5_s": 0.23999999999999844
+    },
+    "s2/ep4": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 88,
+     "interventions": 0,
+     "lead_cnn_monitor_s": 0.40000000000000036,
+     "lead_dist_0.25_s": 0.7000000000000011,
+     "lead_dist_0.3_s": 0.9000000000000004,
+     "lead_dist_0.35_s": 1.1000000000000005,
+     "lead_dist_0.5_s": 1.7000000000000002
+    },
+    "s2/ep51": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 36,
+     "interventions": 0,
+     "lead_cnn_monitor_s": 0.98,
+     "lead_dist_0.25_s": 0.0,
+     "lead_dist_0.3_s": 0.0,
+     "lead_dist_0.35_s": 0.0,
+     "lead_dist_0.5_s": 0.0
+    },
+    "s2/ep78": {
+     "outcome": "collision",
+     "hit": "DYN_2",
+     "steps": 469,
+     "interventions": 0,
+     "lead_cnn_monitor_s": 1.5999999999999943,
+     "lead_dist_0.25_s": 2.0999999999999943,
+     "lead_dist_0.3_s": 4.099999999999994,
+     "lead_dist_0.35_s": 9.899999999999999,
+     "lead_dist_0.5_s": 14.5
+    }
+   },
+   "n_safe": 29,
+   "safe_intervened": 0,
+   "safe_unnecessary": 0,
+   "collisions_with_shield_active": 0,
+   "safe_intervened_frac": 0.0,
+   "safe_unnecessary_frac": 0.0,
+   "phase1_collisions_avoided": 0
+  }
+ }
+}

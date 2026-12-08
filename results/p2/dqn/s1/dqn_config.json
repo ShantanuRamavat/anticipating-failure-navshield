@@ -1,0 +1,20 @@
+{
+  "hidden": [
+    256,
+    256
+  ],
+  "lr": 0.0003,
+  "gamma": 0.99,
+  "batch": 128,
+  "buffer": 200000,
+  "learning_starts": 5000,
+  "train_every": 2,
+  "target_tau": 0.005,
+  "eps_start": 1.0,
+  "eps_end": 0.05,
+  "eps_decay_steps": 100000,
+  "total_steps": 300000,
+  "reward_scale": 0.1,
+  "grad_clip": 10.0,
+  "checkpoint_every": 25000
+}

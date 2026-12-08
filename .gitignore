@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# Webots / logs
+*.log
+
+# large data: download from the v1.0 GitHub release (see README)
+results/p2/data/
+results/p2/corridor/replay/
+cache_*.npz
+
+# rendered videos and frames
+*.mp4
+!results/phase2/phase2_demo.mp4
+frames/

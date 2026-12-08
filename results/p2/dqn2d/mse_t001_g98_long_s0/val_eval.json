@@ -1,0 +1,30 @@
+[
+ {
+  "ckpt": "dqn_0100k.pt",
+  "env_steps": 100140,
+  "goal": 0.01,
+  "collision": 0.91,
+  "timeout": 0.08
+ },
+ {
+  "ckpt": "dqn_0200k.pt",
+  "env_steps": 200366,
+  "goal": 0.005,
+  "collision": 0.38,
+  "timeout": 0.615
+ },
+ {
+  "ckpt": "dqn_0300k.pt",
+  "env_steps": 300150,
+  "goal": 0.01,
+  "collision": 0.495,
+  "timeout": 0.495
+ },
+ {
+  "ckpt": "dqn_0400k.pt",
+  "env_steps": 400094,
+  "goal": 0.005,
+  "collision": 0.565,
+  "timeout": 0.43
+ }
+]

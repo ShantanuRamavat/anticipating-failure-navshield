@@ -1,0 +1,71 @@
+{
+ "train": {
+  "maps": [
+   1,
+   40
+  ],
+  "episodes": 1600,
+  "steps": 699120,
+  "goal": 0.521875,
+  "timeout": 0.358125,
+  "collision": 0.12,
+  "eps0": {
+   "goal": 0.6,
+   "timeout": 0.32,
+   "collision": 0.08
+  },
+  "windows": 699120,
+  "positives": {
+   "2": 384,
+   "5": 960,
+   "10": 1920,
+   "20": 3840
+  }
+ },
+ "val": {
+  "maps": [
+   41,
+   50
+  ],
+  "episodes": 200,
+  "steps": 90220,
+  "goal": 0.51,
+  "timeout": 0.4,
+  "collision": 0.09,
+  "eps0": {
+   "goal": 0.48,
+   "timeout": 0.44,
+   "collision": 0.08
+  },
+  "windows": 90220,
+  "positives": {
+   "2": 36,
+   "5": 90,
+   "10": 180,
+   "20": 360
+  }
+ },
+ "test": {
+  "maps": [
+   51,
+   70
+  ],
+  "episodes": 400,
+  "steps": 174915,
+  "goal": 0.53,
+  "timeout": 0.3525,
+  "collision": 0.1175,
+  "eps0": {
+   "goal": 0.54,
+   "timeout": 0.38,
+   "collision": 0.08
+  },
+  "windows": 174915,
+  "positives": {
+   "2": 94,
+   "5": 235,
+   "10": 470,
+   "20": 940
+  }
+ }
+}

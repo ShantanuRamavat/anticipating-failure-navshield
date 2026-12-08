@@ -1,0 +1,19 @@
+{
+  "python": "3.11.1",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "numpy": "1.26.4",
+  "scipy": "1.17.1",
+  "sklearn": "1.3.1",
+  "pandas": "2.2.2",
+  "torch": "2.8.0+cu126",
+  "matplotlib": "3.8.0",
+  "tensorboard": "2.14.1",
+  "gymnasium": "1.4.0",
+  "stable_baselines3": "2.9.2",
+  "cv2": "4.8.0",
+  "webots_exe": "D:\\DevTools\\Webots\\msys64\\mingw64\\bin\\webots.exe",
+  "webots_version": "R2025a",
+  "torch_forward_ok": true,
+  "cuda_available": true,
+  "cuda_device": "NVIDIA GeForce GTX 1650 Ti"
+}
